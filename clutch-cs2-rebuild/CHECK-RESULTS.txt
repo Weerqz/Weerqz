@@ -1,0 +1,22 @@
+CLUTCH CS2 — REBUILD CHECK RESULTS
+Build: 2.1.0
+Date: 2026-12-09
+
+Local validation performed:
+- npm run check: PASS
+- GET /api/health: HTTP 200
+- Static page, CSS, JS, privacy page: HTTP 200
+- Five local WebP image assets: HTTP 200
+- Register account: HTTP 201
+- Restore authenticated session: PASS
+- Logout: PASS
+- Login again: PASS
+- Duplicate email registration: HTTP 409
+- Foreign Origin registration: HTTP 403
+- Delete with wrong password: HTTP 401
+- Delete with correct password: HTTP 200
+- Direct public access to private SQLite path: HTTP 404
+
+Tests used an isolated temporary database. The test user was removed.
+The public hosting deployment has NOT been performed.
+The project is configured for Node.js 26.14.0 LTS.
